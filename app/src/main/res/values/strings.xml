@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">QRVault</string>
+    <string name="app_tagline">Scan. Create. Save. All Offline.</string>
+    <string name="welcome_subtitle">Your private offline QR &amp; barcode studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_scan_cta">Scan QR &amp; Barcode</string>
+    <string name="home_scan_cta_sub">Instant offline camera detection</string>
+    <string name="home_create_cta">Generate Code</string>
+    <string name="home_create_cta_sub">Custom QR &amp; 1D/2D barcodes</string>
+    <string name="home_quick_actions">Quick Create</string>
+    <string name="home_recent_scans">Recent Scans</string>
+    <string name="home_recent_generated">Recently Created</string>
+    <string name="home_favorites">Favorites</string>
+    <string name="home_offline_badge">100% Offline Vault</string>
+    <string name="home_stats_scans">Scanned</string>
+    <string name="home_stats_created">Created</string>
+    <string name="home_stats_favorites">Saved</string>
+    <string name="home_empty_vault_title">Your vault is ready</string>
+    <string name="home_empty_vault_desc">Scan any QR or barcode, or create custom codes below. Everything stays privately on your device.</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Offline Scanner</string>
+    <string name="scan_hint">Align any QR code or barcode inside the frame</string>
+    <string name="scan_gallery">Scan Photo</string>
+    <string name="scan_permission_title">Camera access needed</string>
+    <string name="scan_permission_desc">QRVault uses your camera strictly on-device to decode QR codes and barcodes offline. No images ever leave your phone.</string>
+    <string name="scan_permission_grant">Allow Camera</string>
+    <string name="scan_permission_settings">Open App Settings</string>
+    <string name="scan_camera_unavailable">Camera hardware is unavailable on this device. You can still scan codes from any photo in your gallery.</string>
+    <string name="scan_result_title">Decoded Result</string>
+    <string name="scan_security_notice">Link preview only — QRVault never opens links automatically.</string>
+    <string name="scan_again">Scan Another</string>
+
+    <!-- Create & Studio -->
+    <string name="create_title">Create Studio</string>
+    <string name="create_tab_qr">QR Code</string>
+    <string name="create_tab_barcode">Barcode</string>
+    <string name="create_customize">Customize Style</string>
+    <string name="create_save">Save to Vault</string>
+    <string name="create_export">Export Image</string>
+    <string name="create_share">Share</string>
+    <string name="studio_title">QR Customization Studio</string>
+    <string name="studio_presets">Designer Presets</string>
+    <string name="studio_colors">Color Palette</string>
+    <string name="studio_pattern">Module Pattern</string>
+    <string name="studio_eyes">Finder Eye Style</string>
+    <string name="studio_logo">Center Logo</string>
+    <string name="studio_logo_pick">Choose Logo</string>
+    <string name="studio_logo_remove">Remove</string>
+    <string name="studio_logo_size">Logo Size</string>
+    <string name="studio_done">Apply Style</string>
+
+    <!-- History -->
+    <string name="history_title">Vault History</string>
+    <string name="history_search_hint">Search codes, Wi-Fi, URLs, formats…</string>
+    <string name="history_empty_title">No matching records</string>
+    <string name="history_empty_desc">Scanned and generated codes stored on your device will appear here.</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_clear_confirm_title">Clear all history?</string>
+    <string name="history_clear_confirm_desc">This permanently removes all saved scans, generated codes, and favorites from your local database.</string>
+
+    <!-- Settings & Privacy -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_scanning">Scanning &amp; History</string>
+    <string name="settings_export">Export Defaults</string>
+    <string name="settings_storage">Local Storage</string>
+    <string name="settings_privacy_title">Offline &amp; Privacy Guarantee</string>
+    <string name="settings_privacy_body">QRVault operates completely offline with zero network permissions. All QR generation, barcode decoding, history, favorites, and exported images stay strictly on your device—no cloud sync, no analytics, no trackers, and no ads.</string>
+    <string name="settings_about_title">About QRVault</string>
+    <string name="settings_version_label">Version %1$s</string>
+
+    <!-- Common Actions -->
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_open_link">Open Link</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_quick_scan">Quick Scan</string>
+    <string name="cd_toggle_flash">Toggle Flashlight</string>
+    <string name="cd_switch_camera">Switch Camera</string>
+    <string name="cd_toggle_favorite">Toggle Favorite</string>
+    <string name="cd_qr_preview">Generated code preview</string>
+    <string name="cd_vault_logo">QRVault Logo</string>
+</resources>

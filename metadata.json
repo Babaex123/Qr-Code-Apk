@@ -1,0 +1,6 @@
+{
+  "name": "QRVault",
+  "description": "Scan. Create. Save. All Offline. An all-in-one offline QR code & barcode scanner, generator, customization studio, and vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
